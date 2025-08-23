@@ -22,6 +22,7 @@ fun NextPageScreen(username: String?, email: String?) {
     ) {
 
         Text("Hi $username")
+        Text("This is your email $email")
     }
 }
 

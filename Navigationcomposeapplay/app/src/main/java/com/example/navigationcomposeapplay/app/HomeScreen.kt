@@ -22,10 +22,6 @@ import androidx.compose.runtime.collectAsState
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.setValue
-import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavHostController
 
@@ -50,7 +46,7 @@ val state by viewModel.homeState.collectAsState()
             value = state.name,
             onValueChange = { viewModel.onInterName(it) },
             label = {
-                Row() {
+                Row {
                     Icon(imageVector = Icons.Default.Person, contentDescription = "")
                     Text(" Enter your name")
                 }
@@ -64,7 +60,7 @@ val state by viewModel.homeState.collectAsState()
             value = state.email,
             onValueChange = { viewModel.onInterEmail(it)},
             label = {
-                Row() {
+                Row{
                     Icon(imageVector = Icons.Default.Email, contentDescription = "")
                     Text(" Enter your Email")
                 }
@@ -78,7 +74,7 @@ val state by viewModel.homeState.collectAsState()
             value =state.phone,
             onValueChange = { viewModel.onInterPhone(it) },
             label = {
-                Row() {
+                Row {
                     Icon(imageVector = Icons.Default.Phone, contentDescription = "")
                     Text(" Enter your Phone")
                 }
@@ -92,7 +88,7 @@ val state by viewModel.homeState.collectAsState()
             value = state.home,
             onValueChange = { viewModel.onInterHome(it)},
             label = {
-                Row() {
+                Row {
                     Icon(imageVector = Icons.Default.Home, contentDescription = "")
                     Text(" Enter your address")
                 }
