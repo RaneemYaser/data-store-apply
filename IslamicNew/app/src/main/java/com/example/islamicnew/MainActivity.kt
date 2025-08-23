@@ -14,6 +14,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import com.example.islamicnew.ui.theme.IslamicNewTheme
 import kotlinx.coroutines.GlobalScope
+import kotlinx.coroutines.channels.Channel
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlin.math.log
@@ -21,16 +22,9 @@ import kotlin.math.log
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        GlobalScope.launch {
-            Greeting(1)
-            Greeting(2)
-        }
-    }
+
+     }
     
-}
-suspend fun Greeting(int: Int) {
-    delay(1000)
-    Log.e("raneem","t$int")
 }
 
 @Preview(showBackground = true)

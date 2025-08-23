@@ -52,7 +52,8 @@ fun CounterScreen(
 @Composable
 fun ItemsInRow(
     contents: List<String>,
-    onClick: (CalculateIntent) -> Unit, modifier: Modifier
+    onClick: (CalculateIntent) -> Unit,
+    modifier: Modifier
 ) {
     Row(
         modifier = Modifier
